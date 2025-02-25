@@ -66,3 +66,6 @@ Build: | 새로운 라이브러리 혹은 패키
 ### 네이밍 컨벤션
 컴포넌트는 Pascal Case로 작성한다. 
 
+### Figma
+[피그마 바로가기](https://www.figma.com/design/wSyDpiIDwv0Yn1uJByQQ4a/final-project?t=0sshh9DkbV7YLXSo-0)
+
