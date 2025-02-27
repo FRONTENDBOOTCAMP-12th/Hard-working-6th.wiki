@@ -63,11 +63,11 @@ Remove: | 파일을 삭제하는 작업만 수행하는 경우
 Merge: | Pull 과정 중 현재 commit과 자동 병합이 일어날 때
 Build: | 새로운 라이브러리 혹은 패키
 
-### 네이밍 컨벤션
-컴포넌트는 Pascal Case로 작성한다. 
+***
 
-### Figma
+### <img src="https://github.com/user-attachments/assets/2137295b-6141-4fa7-9af2-6070521b7ce4" width="20" height="20"> Figma
 [피그마 바로가기](https://www.figma.com/design/wSyDpiIDwv0Yn1uJByQQ4a/final-project?t=0sshh9DkbV7YLXSo-0)
 
-### supabase pw
+### <img src="https://github.com/user-attachments/assets/d150db00-5bfb-4419-8dad-adad5fa2ef0f" width="20" height="20"> Supabase
+ pw: 
 6조화이팅! 
