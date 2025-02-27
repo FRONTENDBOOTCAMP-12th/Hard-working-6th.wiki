@@ -18,7 +18,7 @@
 |2|3|4|5|6|7|8|
 |9|10|11|12|13|14|15|
 |16|17|18|19|20|21|22|
-|23|[24](https://github.com/FRONTENDBOOTCAMP-12th/Hard-working-6th/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2025.02.24))|[25](https://github.com/FRONTENDBOOTCAMP-12th/Hard-working-6th/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2025.02.25))|[26](https://github.com/FRONTENDBOOTCAMP-12th/Hard-working-6th/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2025.02.26))|27|28|
+|23|[24](https://github.com/FRONTENDBOOTCAMP-12th/Hard-working-6th/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2025.02.24))|[25](https://github.com/FRONTENDBOOTCAMP-12th/Hard-working-6th/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2025.02.25))|[26](https://github.com/FRONTENDBOOTCAMP-12th/Hard-working-6th/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2025.02.26))|[27](https://github.com/FRONTENDBOOTCAMP-12th/Hard-working-6th/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2025.02.26))|28|
 ***
 
 ## ✏️ 주간 스프린트 회의
