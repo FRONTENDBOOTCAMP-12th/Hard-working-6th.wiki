@@ -1,8 +1,11 @@
 # 💪 육체노동팀의 wiki에 오신것을 환영합니다! ⛏️
 
-### 프로젝트를 진행하며 스프린트의 기록을 작성한 공간입니다. 
+## 🔨 기술 스택
 
-## 👨‍👩‍👧‍👦 팀원 소개
+[![My Skills](https://skillicons.dev/icons?i=git,ts,react,tailwind,supabase,vite,vercel)](https://skillicons.dev) 
+ &nbsp;&nbsp;<img src="https://github.com/user-attachments/assets/c9cf585e-6385-4755-bd1b-ccef9d1f49e1" width="45" height="45">
+
+## 👷 팀원 소개
 | **명재휘** | **김지명** | **박수진** | **이형주** | **장한나** |
 | :------: | :------: | :------: | :------: | :------: |
 | [<img src="https://avatars.githubusercontent.com/u/72872676?v=4" height=100 width=100> <br/> @myeong-jae-hwi](https://github.com/myeong-jae-hwi) |[<img src="https://avatars.githubusercontent.com/u/71625640?v=4" height=100 width=100> <br/> @ jimyeong21](https://github.com/jimyeong21) | [<img src="https://avatars.githubusercontent.com/u/182604083?v=4" height=100 width=100> <br/> @ ififiam](https://github.com/ififiam) | [<img src="https://avatars.githubusercontent.com/u/26472155?v=4" height=100 width=100> <br/> @ dlgudwn94](https://github.com/dlgudwn94) | [<img src="https://avatars.githubusercontent.com/u/144082610?v=4" height=100 width=100> <br/> @Hanna-Jeanne](https://github.com/Hanna-Jeanne) | 
@@ -19,14 +22,12 @@
 |9|10|11|12|13|14|15|
 |16|17|18|19|20|21|22|
 |23|[24](https://github.com/FRONTENDBOOTCAMP-12th/Hard-working-6th/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2025.02.24))|[25](https://github.com/FRONTENDBOOTCAMP-12th/Hard-working-6th/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2025.02.25))|[26](https://github.com/FRONTENDBOOTCAMP-12th/Hard-working-6th/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2025.02.26))|[27](https://github.com/FRONTENDBOOTCAMP-12th/Hard-working-6th/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2025.02.26))|28|
-***
 
 ## ✏️ 주간 스프린트 회의
 |week1|week2|week3|week4|
 |:---:|:---:|:---:|:---:|
 |02.27|03.07|03.14|03.21|
 
-*** 
 
 ## 🤔 주간 스프린트 회고
 |김지명 🏝️ |명재휘 🍀 |박수진 🐣 |이형주 🐶 |장한나 🌟 |
@@ -36,7 +37,7 @@
 
 *** 
 
-## 💬 코드 컨벤션 
+## ✨ 컨벤션 
 
 
 ### JS 스타일 가이드 
@@ -62,9 +63,26 @@ Init: | 프로젝트 초기 생성
 Rename: | 파일 혹은 폴더명 수정하거나 옮기는 경우
 Remove: | 파일을 삭제하는 작업만 수행하는 경우
 Merge: | Pull 과정 중 현재 commit과 자동 병합이 일어날 때
-Build: | 새로운 라이브러리 혹은 패키
+Build: | 새로운 라이브러리 혹은 패키지 추가
+
+### 네이밍 컨벤션
+
+| 유형 | 네이밍 규칙 |
+|------|------------|
+| **상수(Constant)** | `SCREAMING_SNAKE_CASE` (`MAX_VALUE`, `API_URL`) |
+| **Boolean 변수** | `is`, `has`, `can`, `should`, `must` 접두사 (`isActive`, `hasError`) |
+| **일반 변수** | `camelCase` 사용 (`userName`, `itemList`) |
+| **배열** | 복수형 사용 (`users`, `items`) |
+| **객체** | 단수형 사용 (`user`, `item`) |
+| **클래스 & 인터페이스** | `PascalCase` (`UserProfile`, `OrderService`) |
+| **이벤트 핸들러** | `on` 또는 `handle` 접두사 (`onClickButton`, `handleSubmit`) |
+| **비동기 함수** | `fetch`, `load`, `get`, `request` 사용 (`fetchData`, `loadUser`) |
+| **Enum** | `PascalCase`, 값은 `SCREAMING_SNAKE_CASE` (`UserRole.ADMIN`) |
+
 
 ***
+
+## 📚 추가 자료 
 
 ### <img src="https://github.com/user-attachments/assets/2137295b-6141-4fa7-9af2-6070521b7ce4" width="20" height="20"> Figma
 [피그마 바로가기](https://www.figma.com/design/wSyDpiIDwv0Yn1uJByQQ4a/final-project?t=0sshh9DkbV7YLXSo-0)
