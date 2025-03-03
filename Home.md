@@ -50,7 +50,8 @@
 
 Feat: | 새로운 기능 추가
 -- | --
-BugFix: | 버그 수정
+Feat: | 기능 추가
+Fix: | 버그 수정
 Docs: | 문서의 수정
 Modify: | 코드 변경
 Refactor: | 리팩토링
