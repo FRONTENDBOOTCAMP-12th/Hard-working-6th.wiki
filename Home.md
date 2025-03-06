@@ -102,3 +102,10 @@ Build: | 새로운 라이브러리 혹은 패키지 추가
 ### <img src="https://github.com/user-attachments/assets/d150db00-5bfb-4419-8dad-adad5fa2ef0f" width="20" height="20"> Supabase
  pw: 
 6조화이팅! 
+
+## .env
+```
+VITE_GPTAPI_KEY = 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
+VITE_SB_URL = https://vmovkbputnyciiejwgrz.supabase.co
+VITE_SB_KEY = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZtb3ZrYnB1dG55Y2lpZWp3Z3J6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDA0OTE3NTIsImV4cCI6MjA1NjA2Nzc1Mn0.zO97QT3Zb8W3YYzoobrfY7eZyn0_uJ5RewdKpM-z0io
+```
