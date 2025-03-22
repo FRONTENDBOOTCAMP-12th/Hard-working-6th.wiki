@@ -37,7 +37,7 @@
 ## ✏️ 주간 스프린트 회의
 |week1|week2|week3|week4|
 |:---:|:---:|:---:|:---:|
-|02.27|[03.07](https://github.com/FRONTENDBOOTCAMP-12th/Hard-working-6th/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98--(2025.03.10))|03.14|03.21|
+|02.27|[03.07](https://github.com/FRONTENDBOOTCAMP-12th/Hard-working-6th/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98--(2025.03.10))|[03.14](https://github.com/FRONTENDBOOTCAMP-12th/Hard-working-6th/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98--(2025.03.14))|03.21|
 <br/>
 
 ## 🤔 주간 스프린트 회고
